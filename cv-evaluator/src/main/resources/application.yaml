@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: cv-evaluator
+
+  ai:
+    model:
+      chat: google-genai
+    google:
+      genai:
+        api-key:
+        chat:
+          options:
+            model: gemini-3.1-flash-lite-preview
+            temperature: 1.0
